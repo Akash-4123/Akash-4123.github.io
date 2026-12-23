@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Akash — Java Full Stack Developer</title>
+  <meta name="description" content="Java Full Stack Developer (fresher) skilled in Spring Boot, React, MySQL, REST APIs, and Zoho Creator/CRM. Based in Bengaluru." />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --surface: #12121a;
+      --surface-2: #1a1a25;
+      --border: rgba(255,255,255,0.07);
+      --text: #e8e8ed;
+      --muted: #8b8b9a;
+      --accent: #6ee7b7;
+      --accent-2: #60a5fa;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .bento {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.75rem;
+      transition: border-color .25s ease, background .25s ease;
+    }
+    .bento:hover { border-color: rgba(110,231,183,0.35); background: var(--surface-2); }
+    .chip {
+      display: inline-flex; align-items: center;
+      padding: .3rem .7rem;
+      border-radius: 999px;
+      font-size: .75rem; font-weight: 500;
+      background: rgba(110,231,183,0.08);
+      color: var(--accent);
+      border: 1px solid rgba(110,231,183,0.18);
+      font-family: 'JetBrains Mono', monospace;
+      white-space: nowrap;
+    }
+    .chip-blue {
+      background: rgba(96,165,250,0.08);
+      color: var(--accent-2);
+      border-color: rgba(96,165,250,0.18);
+    }
+    .chip-zoho {
+      background: rgba(251,191,36,0.08);
+      color: var(--warn);
+      border-color: rgba(251,191,36,0.18);
+    }
+    .section-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: .72rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: .5rem;
+    }
+    .glow-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(110,231,183,0.5), transparent);
+      margin: 2.5rem 0;
+    }
+    .project-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: .7rem;
+      color: var(--muted);
+    }
+    .nav-link {
+      color: var(--muted);
+      font-size: .85rem;
+      transition: color .2s;
+    }
+    .nav-link:hover { color: var(--accent); }
+    @media (max-width: 640px) {
+      .bento { padding: 1.25rem; border-radius: 14px; }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen">
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0a0a0f]/80 border-b border-white/[0.06]">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="mono text-sm font-semibold tracking-tight text-[#e8e8ed]">
+        <span class="text-[#6ee7b7]">~/</span>akash
+      </a>
+      <nav class="hidden sm:flex items-center gap-6">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a href="#contact"
+         class="text-xs mono font-medium px-4 py-2 rounded-full bg-[#6ee7b7] text-[#0a0a0f] hover:bg-[#a7f3d0] transition">
+        Hire me
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-5 sm:px-8">
+
+    <!-- ================= HERO ================= -->
+    <section class="pt-16 sm:pt-24 pb-10">
+      <div class="grid lg:grid-cols-12 gap-6 items-end">
+        <div class="lg:col-span-8">
+          <p class="section-label">Portfolio · Bengaluru, Karnataka</p>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+            Java Full Stack Developer
+          </h1>
+          <p class="mt-4 text-lg sm:text-2xl font-semibold text-[#6ee7b7] tracking-tight">
+            Building dependable web applications with Java, Spring Boot, and React.
+          </p>
+          <p class="mt-5 text-[#8b8b9a] text-base sm:text-lg max-w-xl leading-relaxed">
+            Fresher with hands-on full-stack experience, currently interning at StartAhb
+            Technologies. I also automate business workflows in Zoho Creator and CRM.
+            Seeking entry-level Java Developer and Software Engineer roles.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="#projects"
+               class="inline-flex items-center gap-2 bg-[#6ee7b7] text-[#0a0a0f] font-semibold text-sm px-5 py-3 rounded-full hover:bg-[#a7f3d0] transition">
+              <i class="fa-solid fa-diagram-project"></i> View projects
+            </a>
+            <a href="#contact"
+               class="inline-flex items-center gap-2 border border-white/15 text-sm px-5 py-3 rounded-full hover:border-[#6ee7b7]/50 transition">
+              <i class="fa-regular fa-envelope"></i> Contact me
+            </a>
+            <!-- Resume button: uncomment after you upload resume.pdf to the repo -->
+            <!--
+            <a href="resume.pdf" download
+               class="inline-flex items-center gap-2 border border-white/15 text-sm px-5 py-3 rounded-full hover:border-[#6ee7b7]/50 transition">
+              <i class="fa-solid fa-download"></i> Download resume
+            </a>
+            -->
+          </div>
+        </div>
+
+        <!-- Availability card -->
+        <div class="lg:col-span-4">
+          <div class="bento !p-5">
+            <div class="flex items-center gap-2 text-xs mono text-[#6ee7b7]">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#6ee7b7] opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-[#6ee7b7]"></span>
+              </span>
+              OPEN TO WORK
+            </div>
+            <p class="mt-3 text-sm text-[#8b8b9a] leading-relaxed">
+              Available for full-time Java Developer / Software Engineer roles.
+              Immediate joiner. Open to Bengaluru or remote.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Java</span>
+              <span class="chip">Spring Boot</span>
+              <span class="chip chip-blue">React</span>
+              <span class="chip">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="py-4">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <p class="section-label">01 — Selected work</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Projects that prove the stack</h2>
+        </div>
+        <a href="https://github.com/Akash-4123" target="_blank" rel="noopener"
+           class="hidden sm:inline-flex items-center gap-2 text-xs mono text-[#8b8b9a] hover:text-[#6ee7b7] transition">
+          <i class="fa-brands fa-github"></i> All repos
+        </a>
+      </div>
+
+      <!-- Project 1: Java full-stack (primary) -->
+      <article class="bento mb-5">
+        <div class="flex flex-col lg:flex-row gap-6">
+          <div class="lg:w-2/3">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="project-num">01</span>
+              <span class="chip">Java · Spring Boot · React · MySQL</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold tracking-tight">
+              Customer Order & Inventory Management System
+            </h3>
+            <p class="mt-3 text-sm text-[#8b8b9a] leading-relaxed">
+              <strong class="text-[#e8e8ed]">Problem:</strong> Manual order and inventory tracking
+              creates stock mismatches and slow order processing.
+            </p>
+            <p class="mt-2 text-sm text-[#8b8b9a] leading-relaxed">
+              <strong class="text-[#e8e8ed]">What I built:</strong> A full-stack application with
+              RESTful APIs (Spring Boot + Spring Data JPA + Hibernate) and a React dashboard for
+              customers, products, orders, and inventory. Order-processing logic validates stock,
+              auto-calculates totals, and updates inventory atomically.
+            </p>
+            <p class="mt-2 text-sm text-[#8b8b9a] leading-relaxed">
+              <strong class="text-[#e8e8ed]">Outcome:</strong> End-to-end CRUD and order flow
+              working across backend and frontend, tested via Postman.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">REST APIs</span>
+              <span class="chip">Spring Data JPA</span>
+              <span class="chip">Hibernate</span>
+              <span class="chip chip-blue">React dashboard</span>
+            </div>
+          </div>
+          <div class="lg:w-1/3 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-white/[0.06] pt-4 lg:pt-0 lg:pl-6">
+            <div class="text-xs mono text-[#8b8b9a] space-y-1">
+              <p><span class="text-[#6ee7b7]">›</span> Stock validation on order</p>
+              <p><span class="text-[#6ee7b7]">›</span> Auto order-total calculation</p>
+              <p><span class="text-[#6ee7b7]">›</span> React management UI</p>
+            </div>
+            <a href="https://github.com/Akash-4123/customer-order-inventory-management"
+               target="_blank" rel="noopener"
+               class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#6ee7b7] hover:underline">
+              <i class="fa-brands fa-github"></i> View code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Student Management System -->
+      <article class="bento mb-5">
+        <div class="flex flex-col lg:flex-row gap-6">
+          <div class="lg:w-2/3">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="project-num">02</span>
+              <span class="chip">Core Java · JDBC · MySQL · Gradle</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold tracking-tight">Student Management System</h3>
+            <p class="mt-3 text-sm text-[#8b8b9a] leading-relaxed">
+              <strong class="text-[#e8e8ed]">What I built:</strong> A console-based CRUD application
+              using Core Java and OOP principles, with MySQL persistence through JDBC. Includes
+              add, view, search, update, and delete operations, structured with Gradle and tracked
+              with Git.
+            </p>
+            <p class="mt-2 text-sm text-[#8b8b9a] leading-relaxed">
+              <strong class="text-[#e8e8ed]">Why it matters:</strong> Shows I understand the
+              fundamentals — OOP, JDBC, SQL, and build tooling — without framework abstraction.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="chip">Core Java</span>
+              <span class="chip">JDBC</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">Gradle</span>
+            </div>
+          </div>
+          <div class="lg:w-1/3 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-white/[0.06] pt-4 lg:pt-0 lg:pl-6">
+            <div class="text-xs mono text-[#8b8b9a] space-y-1">
+              <p><span class="text-[#6ee7b7]">›</span> CRUD over JDBC</p>
+              <p><span class="text-[#6ee7b7]">›</span> OOP-based design</p>
+              <p><span class="text-[#6ee7b7]">›</span> Gradle build</p>
+            </div>
+            <a href="https://github.com/Akash-4123/StudentManagementSystem"
+               target="_blank" rel="noopener"
+               class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#6ee7b7] hover:underline">
+              <i class="fa-brands fa-github"></i> View code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Zoho lane -->
+      <div class="mt-10 mb-6">
+        <p class="section-label">Automation & Zoho</p>
+        <h3 class="text-xl sm:text-2xl font-bold tracking-tight">Business apps in Zoho Creator & CRM</h3>
+        <p class="mt-2 text-sm text-[#8b8b9a] max-w-2xl">
+          In addition to Java, I build low-code business applications and automations. These projects
+          show workflow design, Deluge scripting, and CRM–Creator integration.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <!-- Zoho 1 -->
+        <article class="bento">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="chip chip-zoho">Zoho Creator · Deluge</span>
+          </div>
+          <h4 class="text-lg font-bold tracking-tight">Smart Supply Chain Management System</h4>
+          <p class="mt-2 text-sm text-[#8b8b9a] leading-relaxed">
+            Inventory, warehouse, order, sales, and return management app. Deluge workflows automate
+            stock updates, status changes, and return processing. Forms, reports, and dashboards for
+            monitoring.
+          </p>
+          <a href="https://github.com/Akash-4123/smart-supply-chain-management-zoho-creator"
+             target="_blank" rel="noopener"
+             class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#fbbf24] hover:underline">
+            <i class="fa-brands fa-github"></i> View code
+          </a>
+        </article>
+
+        <!-- Zoho 2 -->
+        <article class="bento">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="chip chip-zoho">Zoho CRM · Creator · Custom API</span>
+          </div>
+          <h4 class="text-lg font-bold tracking-tight">School Management System</h4>
+          <p class="mt-2 text-sm text-[#8b8b9a] leading-relaxed">
+            Admissions, attendance, exams, and fees in one app. Lead-to-student automation in Zoho
+            CRM, plus a Parent Portal and Student 360 dashboard in Creator, integrated via Deluge
+            and Custom APIs.
+          </p>
+          <a href="https://github.com/Akash-4123/-school-management-system-zoho-crm-creator"
+             target="_blank" rel="noopener"
+             class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-[#fbbf24] hover:underline">
+            <i class="fa-brands fa-github"></i> View code
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="py-4">
+      <p class="section-label">02 — Experience</p>
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-6">Where I’ve been building</h2>
+
+      <div class="bento">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-bold">Java Full Stack Intern</h3>
+            <p class="text-sm text-[#6ee7b7] mono">StartAhb Technologies</p>
+          </div>
+          <span class="text-xs mono text-[#8b8b9a]">Jun 2026 — Present</span>
+        </div>
+        <ul class="mt-4 space-y-2 text-sm text-[#8b8b9a]">
+          <li class="flex gap-2"><span class="text-[#6ee7b7]">›</span> Built RESTful APIs with Spring Boot and integrated them with a React frontend.</li>
+          <li class="flex gap-2"><span class="text-[#6ee7b7]">›</span> Developed and deployed full-stack features using Java and React.</li>
+          <li class="flex gap-2"><span class="text-[#6ee7b7]">›</span> Performed unit testing and maintained code quality aligned with team style guides.</li>
+        </ul>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Spring Boot</span>
+          <span class="chip chip-blue">React</span>
+          <span class="chip">REST APIs</span>
+        </div>
+      </div>
+
+      <div class="bento mt-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-bold">Java Full Stack Training</h3>
+            <p class="text-sm text-[#6ee7b7] mono">JSpiders, Bengaluru</p>
+          </div>
+          <span class="text-xs mono text-[#8b8b9a]">2025</span>
+        </div>
+        <p class="mt-3 text-sm text-[#8b8b9a] leading-relaxed">
+          Structured training covering Core Java, OOP, SQL, JDBC, Spring Boot, and frontend
+          integration — the foundation behind the projects above.
+        </p>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ================= SKILLS + ABOUT ================= -->
+    <section id="about" class="py-4">
+      <div class="grid lg:grid-cols-12 gap-5">
+        <!-- Skills -->
+        <div class="lg:col-span-7">
+          <div class="bento h-full">
+            <p class="section-label">03 — Technical skills</p>
+            <h2 class="text-2xl font-bold tracking-tight mb-5">What I work with</h2>
+
+            <div class="space-y-4">
+              <div>
+                <p class="text-xs mono text-[#8b8b9a] mb-2">LANGUAGES</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="chip">Java</span>
+                  <span class="chip">SQL</span>
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">HTML</span>
+                  <span class="chip">CSS</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-xs mono text-[#8b8b9a] mb-2">FRAMEWORKS & LIBRARIES</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="chip chip-blue">Spring Boot</span>
+                  <span class="chip chip-blue">React JS</span>
+                  <span class="chip">Spring Data JPA</span>
+                  <span class="chip">Hibernate</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-xs mono text-[#8b8b9a] mb-2">DATABASE & TOOLS</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="chip">MySQL</span>
+                  <span class="chip">JDBC</span>
+                  <span class="chip">Postman</span>
+                  <span class="chip">IntelliJ IDEA</span>
+                  <span class="chip">Eclipse</span>
+                  <span class="chip">Git / GitHub</span>
+                  <span class="chip">Gradle</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-xs mono text-[#8b8b9a] mb-2">CONCEPTS</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="chip">OOP</span>
+                  <span class="chip">Collections</span>
+                  <span class="chip">REST API design</span>
+                  <span class="chip">DSA</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-xs mono text-[#8b8b9a] mb-2">ZOHO</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="chip chip-zoho">Zoho Creator</span>
+                  <span class="chip chip-zoho">Zoho CRM</span>
+                  <span class="chip chip-zoho">Deluge</span>
+                  <span class="chip chip-zoho">Workflows</span>
+                  <span class="chip chip-zoho">Custom APIs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About -->
+        <div class="lg:col-span-5">
+          <div class="bento h-full flex flex-col">
+            <p class="section-label">About</p>
+            <h2 class="text-2xl font-bold tracking-tight mb-4">Fresher. But not new to shipping.</h2>
+            <p class="text-sm text-[#8b8b9a] leading-relaxed">
+              I’m M Akash, a B.Tech graduate from UVCE, Bengaluru. I learn by building — which is
+              why my projects cover the full path from database schema and REST APIs to React UI,
+              and why I also picked up Zoho automation alongside Java.
+            </p>
+            <p class="mt-3 text-sm text-[#8b8b9a] leading-relaxed">
+              I’m currently interning on live projects at StartAhb Technologies, writing Spring Boot
+              APIs and React features. I’m looking for a team where I can contribute from day one
+              and keep deepening my backend and full-stack skills.
+            </p>
+            <div class="mt-6 pt-5 border-t border-white/[0.06] text-xs mono text-[#8b8b9a] space-y-1">
+              <p><i class="fa-solid fa-location-dot text-[#6ee7b7] w-4"></i> Bengaluru, Karnataka</p>
+              <p><i class="fa-solid fa-graduation-cap text-[#6ee7b7] w-4"></i> B.Tech, UVCE · CGPA 7.1</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ================= EDUCATION + CERTS ================= -->
+    <section class="py-4">
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="bento">
+          <p class="section-label">Education</p>
+          <div class="space-y-4">
+            <div>
+              <p class="font-semibold text-sm">B.Tech — University Visvesvaraya College of Engineering</p>
+              <p class="text-xs mono text-[#8b8b9a] mt-1">2021 – 2025 · CGPA 7.1</p>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">Class XII — Sri Vidyaniketan PU College</p>
+              <p class="text-xs mono text-[#8b8b9a] mt-1">2020 – 2021 · 82.50%</p>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">Class X — Sneha Jyothi High School</p>
+              <p class="text-xs mono text-[#8b8b9a] mt-1">2018 – 2019 · 75.36%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento">
+          <p class="section-label">Certifications & achievements</p>
+          <ul class="space-y-3 text-sm text-[#8b8b9a]">
+            <li class="flex gap-2"><span class="text-[#6ee7b7]">✓</span> Java Full Stack Development training — JSpiders, Bengaluru (2025)</li>
+            <li class="flex gap-2"><span class="text-[#6ee7b7]">✓</span> Technical Skill Development — Quant Master (Jul 2024)</li>
+            <li class="flex gap-2"><span class="text-[#6ee7b7]">✓</span> Soft Skill Development — Infosys (Feb 2023)</li>
+            <li class="flex gap-2"><span class="text-[#6ee7b7]">✓</span> Volunteer — Impetus Technical Fest 2022, UVCE</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="glow-line"></div>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-8 pb-16">
+      <div class="bento !p-8 sm:!p-10 text-center">
+        <p class="section-label">Let’s talk</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">
+          Available for full-time opportunities.
+        </h2>
+        <p class="mt-3 text-sm text-[#8b8b9a] max-w-lg mx-auto">
+          If you’re hiring for a Java Developer, Software Engineer, or Zoho Developer role,
+          send me a message. I usually reply within a few hours.
+        </p>
+
+        <div class="mt-7 flex flex-wrap justify-center gap-3">
+          <a href="mailto:akash6008mp@gmail.com"
+             class="inline-flex items-center gap-2 bg-[#6ee7b7] text-[#0a0a0f] font-semibold text-sm px-5 py-3 rounded-full hover:bg-[#a7f3d0] transition">
+            <i class="fa-regular fa-envelope"></i> akash6008mp@gmail.com
+          </a>
+          <a href="tel:+918088360669"
+             class="inline-flex items-center gap-2 border border-white/15 text-sm px-5 py-3 rounded-full hover:border-[#6ee7b7]/50 transition">
+            <i class="fa-solid fa-phone"></i> +91 80883 60669
+          </a>
+        </div>
+
+        <div class="mt-6 flex justify-center gap-5 text-[#8b8b9a]">
+          <!-- TODO: replace with your exact LinkedIn profile URL -->
+          <a href="https://www.linkedin.com/in/m-akash" target="_blank" rel="noopener"
+             class="hover:text-[#6ee7b7] transition text-lg" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/Akash-4123" target="_blank" rel="noopener"
+             class="hover:text-[#6ee7b7] transition text-lg" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-white/[0.06] py-6 text-center text-xs mono text-[#8b8b9a]">
+    <p>Built by M Akash · Bengaluru · <span class="text-[#6ee7b7]">Java Full Stack</span></p>
+  </footer>
+
+</body>
+</html>
